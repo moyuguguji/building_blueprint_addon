@@ -1,0 +1,18 @@
+{
+  "message.building_blueprint_addon.placement_blocked": "无法放置蓝图：目标区域被 %1$s 个方块阻挡（例如位于 %3$s 的 %2$s）。",
+  "message.building_blueprint_addon.out_of_bounds": "无法放置蓝图：目标区域超出了世界建筑高度或世界边界。",
+  "message.building_blueprint_addon.validation_failed": "蓝图放置校验失败：%s",
+  "message.building_blueprint_addon.saved_name": "已设置蓝图自定义名称：%s",
+  "message.building_blueprint_addon.saved_name_with_key": "已设置蓝图名称 '%s'（生成翻译键：%s）。",
+  "message.building_blueprint_addon.command.hold_blueprint": "请在主手或副手持有一张建筑蓝图。",
+  "message.building_blueprint_addon.command.empty_name": "蓝图名称或翻译键不能为空。",
+  "message.building_blueprint_addon.command.info": "蓝图ID：%s | 翻译键：%s | 对应名称：%s",
+  "message.building_blueprint_addon.command.set_success": "已生成翻译键 '%s' -> '%s'。",
+  "message.building_blueprint_addon.command.clear_success": "已清除蓝图的自定义名称与翻译键。",
+  "message.building_blueprint_addon.command.export_success": "已导出 %s 条蓝图翻译条目到 %s。",
+  "message.building_blueprint_addon.command.export_failed": "导出蓝图翻译文件失败。",
+  "screen.building_blueprint_addon.save.custom_name": "自定义名称（可选）",
+  "screen.building_blueprint_addon.save.custom_name_hint": "输入蓝图显示名称...",
+  "screen.building_blueprint_addon.save.generated_key": "翻译键：%s",
+  "tooltip.building_blueprint_addon.translation_key": "翻译键：%s"
+}

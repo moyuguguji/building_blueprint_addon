@@ -1,0 +1,18 @@
+{
+  "message.building_blueprint_addon.placement_blocked": "Cannot place blueprint: %s block(s) obstructed (e.g. %s at %s).",
+  "message.building_blueprint_addon.out_of_bounds": "Cannot place blueprint: target area is outside the world build height or world border.",
+  "message.building_blueprint_addon.validation_failed": "Blueprint placement check failed: %s",
+  "message.building_blueprint_addon.saved_name": "Blueprint custom name set to: %s",
+  "message.building_blueprint_addon.saved_name_with_key": "Blueprint name set to '%s' (generated key: %s).",
+  "message.building_blueprint_addon.command.hold_blueprint": "Please hold a Building Blueprint in your main hand or offhand.",
+  "message.building_blueprint_addon.command.empty_name": "Blueprint name or translation key cannot be empty.",
+  "message.building_blueprint_addon.command.info": "Blueprint ID: %s | Translation Key: %s | Display Name: %s",
+  "message.building_blueprint_addon.command.set_success": "Generated translation key '%s' -> '%s'.",
+  "message.building_blueprint_addon.command.clear_success": "Cleared custom blueprint name and translation key.",
+  "message.building_blueprint_addon.command.export_success": "Exported %s blueprint translation entries to %s.",
+  "message.building_blueprint_addon.command.export_failed": "Failed to export generated blueprint translation file.",
+  "screen.building_blueprint_addon.save.custom_name": "Custom Name (Optional)",
+  "screen.building_blueprint_addon.save.custom_name_hint": "Enter display name...",
+  "screen.building_blueprint_addon.save.generated_key": "Key: %s",
+  "tooltip.building_blueprint_addon.translation_key": "Translation Key: %s"
+}

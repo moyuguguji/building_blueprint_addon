@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.blueprintaddon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlueprintNetworkMixin",
+    "BlueprintTemplateManagerMixin",
+    "BuildingBlueprintItemMixin"
+  ],
+  "client": [
+    "BlueprintLibraryScreenMixin",
+    "BlueprintSaveScreenMixin",
+    "ClientBlueprintPreviewRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
