@@ -6,7 +6,7 @@
 
 ## 中文简介
 
-适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的 **Building Blueprint** 附属模组。
+适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的 **[Building Blueprint](https://modrinth.com/mod/building-blueprint)**（[CurseForge](https://www.curseforge.com/minecraft/mc-mods/building-blueprint)）附属模组。
 
 ### 主要功能
 - **防止覆盖已有方块**：放置蓝图时保护现有方块，避免误覆盖已建好的结构。
@@ -31,7 +31,7 @@
 
 ## English
 
-An addon mod for **Building Blueprint** on **Minecraft 1.21.1 (NeoForge 21.1.267)**.
+An addon mod for **[Building Blueprint](https://modrinth.com/mod/building-blueprint)** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/building-blueprint)) on **Minecraft 1.21.1 (NeoForge 21.1.267)**.
 
 ### Key Features
 - **Prevent Overwriting Existing Blocks**: Protects already-placed blocks when placing blueprints.
